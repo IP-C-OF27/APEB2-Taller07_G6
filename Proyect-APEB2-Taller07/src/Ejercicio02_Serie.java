@@ -1,14 +1,11 @@
-
 import java.util.Scanner;
-
 /**
- * Escriba un programa que permita presentar la siguiente serie: 1/2, 1/3, 2/5,
- * 3/7, 5/11, 8/13, . . . fibonaccis / primos
- *
- * @Brithany Celi, Joel Valdez
+ * Ejercicio 02: "Escriba un programa que permita presentar la siguiente serie:
+ * 1/2, 1/3, 2/5, 3/7, 5/11, 8/13, . . . fibonaccis / primos "
+ * @author Brithany Celi, Joel Valdez
+ * @version 1.0
  */
 public class Ejercicio02_Serie {
-
     public static void main(String[] args) {
         Scanner tcl = new Scanner(System.in);
         int a = 1, b = 0, fib, cantP = 1, sec = 2, lim;
@@ -35,8 +32,9 @@ public class Ejercicio02_Serie {
         System.out.println("fibonaccis / primos ");
     }
 }
-/**
- * Evidencia del run * run-single: Ingresar lim: 8 1/2, 1/3, 2/5, 3/7, 5/11,
- * 8/13, 13/17, 21/19, fibonaccis / primos BUILD SUCCESSFUL (total time: 21
- * seconds)
+/***
+ * EVIDENCIA DEL RUN:
+ * Ingresar lim: 10
+ * 1/2, 1/3, 2/5, 3/7, 5/11, 8/13, 13/17, 21/19, 34/23, 55/29, fibonaccis / primos 
+ * BUILD SUCCESSFUL (total time: 4 seconds)
  */
