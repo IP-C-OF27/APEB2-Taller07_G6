@@ -28,5 +28,7 @@ public class Ejercicio04_Arreglo {
 }
 /***
  * EVIDENCIA DEL RUN:
- 
+ Por arriba de 9.0 hay: 8
+Por arriba de 9.0 hay: 5
+BUILD SUCCESSFUL (total time: 0 seconds)
  */
